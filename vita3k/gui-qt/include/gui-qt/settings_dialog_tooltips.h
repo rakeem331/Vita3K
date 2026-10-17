@@ -42,6 +42,7 @@ public:
     QString modules_auto_manual;
     QString modules_manual;
     QString cpu_opt;
+    QString cpu_fastmem;
     QString backend_renderer;
     QString renderer_accuracy;
     QString vsync;
@@ -71,6 +72,7 @@ public:
     QString demo_mode;
     QString boot_fullscreen;
     QString show_live_area;
+    QString auto_create_appmeta;
     QString show_compile_shaders;
     QString check_for_updates;
     QString log_compat_warn;
